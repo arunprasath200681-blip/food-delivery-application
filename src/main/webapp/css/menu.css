@@ -1,0 +1,482 @@
+
+/* ==============================
+   GENERAL STYLES
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f8f8;
+    color: #222;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ==============================
+   NAVIGATION BAR
+============================== */
+
+.navbar {
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 8%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #e23744;
+    letter-spacing: -1px;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: #333;
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #e23744;
+}
+
+/* ==============================
+   MAIN CONTAINER
+============================== */
+
+.container {
+    width: 84%;
+    max-width: 1250px;
+    margin: 35px auto 60px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: #e23744;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    color: #b91e2b;
+}
+
+/* ==============================
+   CART MESSAGE
+============================== */
+
+.cart-message {
+    padding: 15px 20px;
+    margin-bottom: 25px;
+    background: #e5f7e9;
+    color: #18833a;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* ==============================
+   RESTAURANT HEADING
+============================== */
+
+.restaurant-heading {
+    background: linear-gradient(120deg, #fff0e9, #ffe1dc);
+    padding: 45px;
+    border-radius: 15px;
+    margin-bottom: 45px;
+}
+
+.heading-label,
+.section-label {
+    display: inline-block;
+    color: #e23744;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.restaurant-heading h1 {
+    font-size: 36px;
+    color: #222;
+    margin-bottom: 12px;
+}
+
+.restaurant-heading p {
+    max-width: 750px;
+    color: #666;
+    font-size: 15px;
+}
+
+.restaurant-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 22px;
+}
+
+.restaurant-meta span {
+    color: #444;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ==============================
+   MENU HEADING
+============================== */
+
+.menu-section {
+    width: 100%;
+}
+
+.menu-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.menu-heading h2 {
+    font-size: 30px;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.menu-heading p {
+    color: #777;
+    font-size: 14px;
+}
+
+.menu-heading input {
+    width: 300px;
+    padding: 14px 18px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: white;
+}
+
+.menu-heading input:focus {
+    border-color: #e23744;
+    box-shadow: 0 0 0 3px rgba(226, 55, 68, 0.1);
+}
+
+/* ==============================
+   CATEGORY NAVIGATION
+============================== */
+
+.category-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.category-button {
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background: white;
+    color: #444;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-button:hover {
+    border-color: #e23744;
+    color: #e23744;
+}
+
+.category-button.active {
+    background: #e23744;
+    border-color: #e23744;
+    color: white;
+}
+
+/* ==============================
+   CATEGORY SECTION
+============================== */
+
+.category-section {
+    margin-bottom: 45px;
+}
+
+.category-section h3 {
+    font-size: 23px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+/* ==============================
+   FOOD GRID
+============================== */
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* ==============================
+   FOOD CARD
+============================== */
+
+.food-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #eee;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 25px rgba(0, 0, 0, 0.1);
+}
+
+.food-image,
+.food-placeholder {
+    width: 100%;
+    height: 200px;
+}
+
+.food-image {
+    display: block;
+    object-fit: cover;
+}
+
+.food-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffe8e3;
+    color: #e23744;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-info h4 {
+    font-size: 19px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.food-description {
+    min-height: 42px;
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.food-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.price {
+    color: #222;
+    font-size: 19px;
+}
+
+.available {
+    color: #18833a;
+    background: #e5f7e9;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* ==============================
+   ADD TO CART
+============================== */
+
+.add-cart-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.add-cart-form label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #555;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.add-cart-form input[type="number"] {
+    width: 75px;
+    padding: 9px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+.add-cart-form input[type="number"]:focus {
+    border-color: #e23744;
+}
+
+.add-cart-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background: #e23744;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.add-cart-button:hover {
+    background: #bd1f2c;
+}
+
+/* ==============================
+   EMPTY MESSAGE
+============================== */
+
+.empty-message {
+    padding: 35px 20px;
+    text-align: center;
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+    padding: 25px;
+    text-align: center;
+    background: #222;
+    color: #ddd;
+    font-size: 13px;
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+============================== */
+
+@media (max-width: 900px) {
+
+    .food-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .restaurant-heading {
+        padding: 35px;
+    }
+
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .navbar nav {
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .container {
+        width: 92%;
+        margin-top: 25px;
+    }
+
+    .restaurant-heading {
+        padding: 25px 20px;
+    }
+
+    .restaurant-heading h1 {
+        font-size: 27px;
+    }
+
+    .restaurant-meta {
+        gap: 12px;
+    }
+
+    .menu-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .menu-heading h2 {
+        font-size: 25px;
+    }
+
+    .menu-heading input {
+        width: 100%;
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .food-image,
+    .food-placeholder {
+        height: 220px;
+    }
+
+}
